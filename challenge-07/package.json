@@ -1,0 +1,18 @@
+{
+  "name": "advent-of-workflow-challenge-07-sleigh-bay-rollback-draft",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Private local draft for Diagrid Advent of Workflow Challenge 7",
+  "scripts": {
+    "start": "node src/app.mjs",
+    "test": "node --test",
+    "check": "node --check src/workflow.mjs && node --check src/activities.mjs && node --check src/app.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@dapr/dapr": "3.19.0"
+  }
+}
